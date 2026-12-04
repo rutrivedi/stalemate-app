@@ -1,0 +1,103 @@
+:root {
+  --bg: #fbf8f3;
+  --surface: #ffffff;
+  --text: #1f1b16;
+  --muted: #5c544a;
+  --accent: #8a4b14;
+  --rule: #e6dfd4;
+  --measure: 42rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17140f;
+    --surface: #211d17;
+    --text: #f2ece3;
+    --muted: #b9afa1;
+    --accent: #e3a660;
+    --rule: #3a342b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+header, main, footer {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav { display: flex; gap: 1.25rem; }
+
+nav a, footer a, main a { color: var(--accent); }
+
+nav a[aria-current="page"] { color: var(--text); text-decoration: none; font-weight: 600; }
+
+main { padding-top: 2rem; padding-bottom: 3rem; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+
+h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; }
+
+h3 { font-size: 1.0625rem; margin: 1.5rem 0 0.25rem; }
+
+.lede { font-size: 1.1875rem; color: var(--muted); margin-top: 0; }
+
+.updated { color: var(--muted); font-size: 0.9375rem; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.card h2 { margin-top: 0; }
+
+ul { padding-left: 1.25rem; }
+
+li + li { margin-top: 0.35rem; }
+
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+
+th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--rule); }
+
+th { font-weight: 600; }
+
+footer {
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
