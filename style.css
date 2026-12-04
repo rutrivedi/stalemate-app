@@ -101,3 +101,18 @@ footer {
   color: var(--muted);
   font-size: 0.9375rem;
 }
+
+ol { padding-left: 1.25rem; }
+
+.shot { margin: 1rem 0; }
+
+.shot img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+
+.shot figcaption { color: var(--muted); font-size: 0.9375rem; margin-top: 0.5rem; }
